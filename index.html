@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<div class="container">
+		<header>
+    <div class="logo">ШКМ</div>
+    <nav>
+        <a href="#about">Про нас</a>
+        <a href="#courses">Курси</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+</header>
+<section class="hero">
+    <h1>Школа Комп'ютерної Майстерності</h1>
+    <p>Навчись програмувати, створювати сайти та працювати з технологіями</p>
+    <button>Почати навчання</button>
+</section>
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+nav a {
+    color: #e2e8f0;
+    margin-left: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #94a3b8;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* АНИМАЦИЯ */
+.hero h1, .hero p, .hero button {
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+	ection id="courses">
+    <h2 style="text-align:center;">Наші курси</h2>
+
+    <div class="courses-container">
+        
+        <div class="course-card">
+            <h3>HTML & CSS</h3>
+            <p>Навчись створювати сайти з нуля</p>
+            <button onclick="alert('Ти записався на HTML & CSS')">Записатися</button>
+        </div>
+
+        <div class="course-card">
+            <h3>JavaScript</h3>
+            <p>Додай логіку та інтерактивність</p>
+            <button onclick="alert('Ти записався на JavaScript')">Записатися</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Python</h3>
+            <p>Один із найпопулярніших мов програмування</p>
+            <button onclick="alert('Ти записався на Python')">Записатися</button>
+        </div>
+
+    </div>
+</section>
+	</div>
+</body>
+</html>
